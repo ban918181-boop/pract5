@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="../8mnogomerMass/8mnogomerMass.csproj" />
+  <Project Path="../operCMass26/operCMass26.csproj" />
+  <Project Path="pract5.csproj" />
+</Solution>
